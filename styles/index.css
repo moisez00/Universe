@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: Roboto, sans-serif;
+}
+
+body{
+
+    background-image: url(../assets/mountains-universe-1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 100vh;
+}
+
+header{
+
+    display: flex;
+    padding: 40px 72px;
+    gap: 44px;
+    align-items: center;
+
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 44px;
+
+        a{
+            font-size: 22px;
+            color: #c4c4cc;
+            text-decoration: none;
+        }
+    
+        .ativa {
+            color: #fff;
+            font-weight: bold;
+        }
+    }
+}
+
+    
+
+
+main{
+    margin-top: 220px;
+    width: fit-content;
+    margin-inline: auto;
+
+    h1{
+        font-size: 48px;
+        color: #e1e1e6;
+        line-height: 125%;
+        margin-bottom: 24px;
+    }
+    a{
+        border: 2px solid #fff;
+        display: block;
+        width: fit-content;
+        margin-inline: auto;
+        padding: 12px 32px;
+        color: #fff;
+        line-height: 24px;
+        border-radius: 5px;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+}
